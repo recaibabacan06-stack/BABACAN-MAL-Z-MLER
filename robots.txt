@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://github.io
+Sitemap: https://recaibabacan06-stack.github.io/BABACAN-MAL-Z-MLER/sitemap.xml
